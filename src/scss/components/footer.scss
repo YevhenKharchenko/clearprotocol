@@ -1,5 +1,5 @@
 .footer {
-  background: #25333a;
+  background: #771c1d;
 
   @include media(desktop) {
   }
@@ -59,7 +59,7 @@
 
     &::after {
       content: '|';
-      font-family: 'Fredoka', sans-serif;
+      font-family: 'Orbitron', sans-serif;
       font-weight: 600;
       font-size: 14px;
       line-height: 1.28571;
@@ -86,7 +86,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Orbitron', sans-serif;
   font-weight: 600;
   font-size: 14px;
   line-height: 1.28571;
@@ -100,7 +100,7 @@
 }
 
 .footer-text {
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Orbitron', sans-serif;
   font-weight: 600;
   font-size: 14px;
   line-height: 1.28571;

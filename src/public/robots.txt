@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://calmprotocol.pro/sitemap.xml
+Sitemap: https://clearprotocol.space/sitemap.xml
